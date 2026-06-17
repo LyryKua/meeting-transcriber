@@ -1,0 +1,7 @@
+/audio
+/output
+
+.env
+
+/.venv
+/src/__pycache__
